@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="chat-header">
+        <h1>Chat App</h1>
+        <div id="user-count">0 users online</div>
+      </div>
+
+      <div class="chat-container">
+        <div id="messages" class="messages"></div>
+        <div id="typing-indicator" class="typing-indicator"></div>
+      </div>
+
+      <div class="input-container">
+        <div id="username-modal" class="modal">
+          <div class="modal-content">
+            <h2>Welcome to Chat!</h2>
+            <p>Please enter your username to start chatting:</p>
+            <input
+              type="text"
+              id="username-input"
+              placeholder="Enter your username"
+              maxlength="20"
+            />
+            <button id="join-btn">Join Chat</button>
+          </div>
+        </div>
+
+        <div id="chat-input" class="chat-input" style="display: none">
+          <input
+            type="text"
+            id="message-input"
+            placeholder="Type your message..."
+            maxlength="500"
+          />
+          <button id="send-btn">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
